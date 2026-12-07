@@ -1,0 +1,588 @@
+
+body {
+  height: 100dvh;
+  width: 100dvw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e9ebef;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.phone {
+  width: min(100%, 430px);
+  height: 100dvh;
+  background: #f6f6f6;
+}
+
+.app-screen {
+  height: 100dvh ;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+  background: #f7f7f7;
+}
+
+.top-header {
+  height: 15%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 0 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #173b78;
+  font-size: clamp(29px, 8vw, 39px);
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.brand-dots {
+  display: flex;
+  gap: 3px;
+  align-items: center;
+}
+
+.brand-dots i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #f5cc19;
+}
+
+.brand-dots i:first-child {
+  width: 19px;
+  height: 19px;
+}
+
+.menu-button {
+  position: absolute;
+  right: 21px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 0;
+  background: transparent;
+  width: 23px;
+  padding: 4px 0;
+  display: grid;
+  gap: 4px;
+}
+
+.menu-button span {
+  height: 1px;
+  width: 19px;
+  background: #597083;
+}
+
+.welcome {
+  width: 90%;
+  height: 55%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.welcome h1 {
+  margin: 0;
+  color: #55565a;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -.7px;
+}
+
+.customer-name {
+  margin: 25px 0 0;
+  font-size: 23px;
+  font-weight: 700;
+  color: #77787b;
+}
+
+.profile-symbol {
+  width: 69px;
+  height: 69px;
+}
+
+.profile-symbol svg {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: #16718a;
+  stroke-width: 2.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.password-button {
+  width: 90%;
+  min-height: 52px;
+  border: 1.5px solid #3e477e;
+  border-radius: 30px;
+  background: transparent;
+  color: #414b83;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.password-button:active {
+  background: #e9ebf4;
+}
+
+.promotion {
+  height: 100%;
+  border-radius: 17px;
+  overflow: hidden;
+  display: flex;
+  align-items: stretch;
+  background: linear-gradient(110deg, #123d91, #0c2d73);
+  color: white;
+  align-items: center;
+  justify-content: center;
+}
+
+.promo-person {
+  width: 104px;
+  flex: 0 0 104px;
+  position: relative;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+.person-head {
+  position: absolute;
+  width: 30px;
+  height: 35px;
+  left: 37px;
+  top: 14px;
+  border-radius: 45% 45% 42% 42%;
+  background: linear-gradient(90deg, #b96e4c, #f0bd98 48%, #9b523b);
+  border: 3px solid #272d38;
+}
+
+.person-head::before {
+  content: "";
+  position: absolute;
+  width: 29px;
+  height: 12px;
+  top: -4px;
+  left: -2px;
+  background: #302a2b;
+  border-radius: 60% 60% 20% 20%;
+}
+
+.person-body {
+  position: absolute;
+  width: 78px;
+  height: 90px;
+  left: 13px;
+  bottom: -21px;
+  border-radius: 34px 34px 0 0;
+  background: linear-gradient(90deg, #72a9c2, #d4e7eb 50%, #69a1bd);
+}
+
+.credit-card {
+  position: absolute;
+  left: -4px;
+  top: 15px;
+  width: 34px;
+  height: 23px;
+  border-radius: 3px;
+  color: white;
+  background: #163f9a;
+  border: 1px solid #b9d7f5;
+  font-size: 12px;
+  display: grid;
+  place-items: center;
+  transform: rotate(-13deg);
+}
+
+.promo-copy {
+  padding: 15px 13px 12px 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.promo-copy strong {
+  font-size: 14px;
+  line-height: 1.3;
+  font-weight: 800;
+}
+
+.promo-copy p {
+  margin: 7px 0 8px;
+  font-size: 12px;
+  line-height: 1.45;
+  font-weight: 500;
+}
+
+.promo-copy button {
+  margin-top: auto;
+  border: 0;
+  padding: 2px 0;
+  color: white;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.bottom-nav {
+  height: 10%;
+  width: 100%;
+  background: white;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  place-items: center;
+  border-top: 1px solid #f0f0f0;
+}
+
+.nav-item {
+  height: fit-content;
+  width: 22%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 7px;
+  color: #77787c;
+  background: transparent;
+  border: 0;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.nav-icon {
+  height: 24px;
+  color: #656b74;
+  font-size: 25px;
+  line-height: 22px;
+}
+
+.nav-codi {
+  height: 24px;
+  color: #222;
+  font-size: 10px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+}
+
+.toast {
+  position: absolute;
+  z-index: 2;
+  bottom: 94px;
+  left: 18px;
+  right: 18px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 5px 22px #0002;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12px;
+}
+
+.toast button {
+  border: 0;
+  background: transparent;
+  font-size: 20px;
+  color: #555;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: #07163899;
+}
+
+.login-modal {
+  width: min(100%, 390px);
+  position: relative;
+  padding: 32px 25px 24px;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 15px 50px #0003;
+}
+
+.close-modal {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  border: 0;
+  background: transparent;
+  color: #555;
+  font-size: 27px;
+}
+
+.modal-brand {
+  color: #173b78;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.login-modal h2 {
+  margin: 28px 0 5px;
+  color: #444;
+  font-size: 21px;
+}
+
+.modal-subtitle {
+  margin: 0 0 25px;
+  color: #777;
+  font-size: 13px;
+}
+
+.login-modal label {
+  display: block;
+  margin-bottom: 8px;
+  color: #454545;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.password-field {
+  height: 48px;
+  display: flex;
+  border: 1px solid #b8bdc9;
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.password-field:focus-within {
+  border-color: #173b78;
+  box-shadow: 0 0 0 2px #173b7818;
+}
+
+.password-field input {
+  min-width: 0;
+  flex: 1;
+  padding: 0 12px;
+  border: 0;
+  outline: 0;
+  color: #333;
+  background: transparent;
+  font-size: 14px;
+}
+
+.password-field button {
+  border: 0;
+  padding: 0 11px;
+  background: transparent;
+  color: #24457e;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.submit-button {
+  width: 100%;
+  height: 48px;
+  margin-top: 20px;
+  border: 0;
+  border-radius: 25px;
+  background: #173b78;
+  color: white;
+  font-weight: 700;
+}
+
+.form-message {
+  margin: 10px 0 0;
+  color: #a13b32;
+  font-size: 12px;
+}
+
+.forgot-button {
+  display: block;
+  margin: 17px auto 0;
+  border: 0;
+  background: transparent;
+  color: #24457e;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.security-note {
+  margin: 22px 0 0;
+  color: #888;
+  text-align: center;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.screen-container{
+  width: 100dvw;
+  height: 100dvh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+    background: #e9ebef;
+}
+.screen-bottom-nav{
+  width: 100%;
+  height: 10%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.screen-box{
+  width: min(100%,430px);
+  height: 100%;
+  margin-inline: auto;
+  background:#f6f6f6;
+   display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+}
+.top-navbar-container{
+  width: 100%;
+  height: 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.options-top{
+  width: 40%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 10px;
+}
+.options-top > span{
+  width: 40px;
+  height: 40px;
+  background-color: #bbd1ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+.main-dashboard-data{
+  width: 100%;
+  height: 80%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  row-gap: 20px;
+}
+.name-user{
+  width: fit-content;
+  align-self: flex-start;
+  height: fit-content;
+  font-size: 24px;
+  margin-left: 20px;
+  color: #0c2d73;
+  font-weight: bold;
+}
+.card-container{
+  width: 80%;
+  height: 48%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.promo-card{
+ width: calc(100% - 48px);
+  height: 25%;
+  outline: 2px solid black;
+  border-radius: 15px;
+}
+.card-design{
+  width: 100%;
+  height: 70%;
+  border-radius: 15px;
+  background-color: #0c2d73;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  color: #ffffff;
+}
+.card-design > div{
+  width: 90%;
+  height: 30%;
+}
+.card-design-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.card-design-amount{
+   display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+}
+.card-design-bottom{
+   display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.botons-card{
+  width: 100%;
+  height: 25%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.botons-card > div{
+  width: fit-content;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+}
+.botons-card > div > p{
+  font-size: 12px;
+  color: #0c2d73;
+  font-weight: 500;
+}
+.botons-card-button{
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background-color: #0c2d73;
+  border: none;
+}
+.more-data{
+  width: fit-content;
+  height: fit-content;
+  padding: 5px 8px;
+  border: 2px solid white;
+  border-radius: 15px / 15px;
+  font-size: 14px;
+}
+.screen-bottom-nav > div{
+  width: fit-content;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  row-gap: 5px;
+}
+.screen-bottom-nav > div > p{
+  font-size: 12px;
+}
