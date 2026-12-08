@@ -1,8 +1,6 @@
-import { useNavigate } from "react-router-dom";
 import '../App.css'
 
 const PayScreen=()=>{
-      const navigate = useNavigate();
 
     return(
         <article className='screen-container'           
