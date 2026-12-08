@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router-dom";
-
+import '../App.css'
 
 const PayScreen=()=>{
       const navigate = useNavigate();
@@ -24,7 +24,32 @@ const PayScreen=()=>{
                 <div
                     style={{width:'90%',height:'90%',display:'flex',justifyContent:'center',alignItems:'center'}}
                 >
-                    cardd</div>
+                <article
+                    className="pay-card"
+>
+                <div>
+                    <section>
+                        <p>CUENTA EFECTIVA DIGITAL</p>
+                        <p>**** **** **** 7191</p>
+                    </section>
+                    <section>
+                        <p>SALDO ACTUAL</p>
+                        <p>$0.45</p>
+                    </section>
+                </div>
+                <div>Enviar dinero</div>
+                <div>
+                    <input type="text" name="" id=""
+                        placeholder="CLABE, tarjeta o cuenta "
+                    />
+                    <div>
+                        <button>E</button>
+                        <button>T</button>
+                    </div>
+                </div>
+                <div>Continuar</div>
+                </article>
+                </div>
             </div>
         </article>
     )
