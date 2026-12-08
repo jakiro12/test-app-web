@@ -28,26 +28,52 @@ const PayScreen=()=>{
                     className="pay-card"
 >
                 <div>
-                    <section>
+                    <section
+                        className="data-status-pay"
+                    >
                         <p>CUENTA EFECTIVA DIGITAL</p>
-                        <p>**** **** **** 7191</p>
+                        <p
+                            style={{fontSize:14}}
+                        >**** **** **** 7191</p>
                     </section>
-                    <section>
-                        <p>SALDO ACTUAL</p>
-                        <p>$0.45</p>
+                    <section
+                    className="data-status-pay"
+                    >
+                        <p
+                            style={{fontSize:15,fontWeight:'bold',color:'#c3c4c7'}}
+                        >Saldo actual</p>
+                        <p
+                            style={{fontSize:24,fontWeight:'bold'}}
+                        >$0.45</p>
                     </section>
                 </div>
-                <div>Enviar dinero</div>
-                <div>
+                <div
+                    style={{width:'90%',height:20,fontWeight:'bold',color:'#c3c4c7',fontSize:14,textAlign:'center',marginBottom:35,borderBottom:'1px solid #c3c3c3'}}
+                >Enviar dinero</div>
+                <div
+                    className="pay-data-input"
+                >
                     <input type="text" name="" id=""
                         placeholder="CLABE, tarjeta o cuenta "
                     />
                     <div>
+                        <aside>
                         <button>E</button>
-                        <button>T</button>
+                            <p
+                            style={{textAlign:'center',width:'80%',flexWrap:'wrap'}}
+
+                            >Cuentas registradas</p>
+                        </aside>
+                        <aside>
+                        <button>E</button>
+                            <p
+                            style={{textAlign:'center',width:'80%',flexWrap:'wrap'}}
+                            
+                            >Numero celular</p>
+                        </aside>
                     </div>
                 </div>
-                <div>Continuar</div>
+                <button>Continuar</button>
                 </article>
                 </div>
             </div>
