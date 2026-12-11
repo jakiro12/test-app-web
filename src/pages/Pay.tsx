@@ -56,16 +56,24 @@ const PayScreen=()=>{
                     />
                     <div>
                         <aside>
-                        <button>E</button>
+                        <button>
+                               <img 
+                    style={{width:30,height:30}}
+                    src="star.svg" alt="Home" />
+                        </button>
                             <p
-                            style={{textAlign:'center',width:'80%',flexWrap:'wrap'}}
+                            style={{textAlign:'center',width:'80%',flexWrap:'wrap',color:'#0c2d73'}}
 
                             >Cuentas registradas</p>
                         </aside>
                         <aside>
-                        <button>E</button>
+                        <button>
+                            <img 
+                    style={{width:30,height:30}}
+                    src="phone.svg" alt="Home" />
+                        </button>
                             <p
-                            style={{textAlign:'center',width:'80%',flexWrap:'wrap'}}
+                            style={{textAlign:'center',width:'80%',flexWrap:'wrap',color:'#0c2d73'}}
                             
                             >Numero celular</p>
                         </aside>

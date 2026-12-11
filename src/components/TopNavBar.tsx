@@ -4,7 +4,19 @@ const TopNavBar=()=>{
         <section
             className='top-navbar-container'
         >
-            <span>L</span>
+            <div
+                style={{width:'fit-content',marginLeft:10,flexDirection:'row',display:'flex',justifyContent:'center',alignItems:'center',columnGap:3}}
+            >
+                <span
+                    style={{width:25,height:25,backgroundColor:'#eeff00',borderRadius:20,display:'block'}}
+                ></span>
+                <span
+                    style={{width:18,height:18,backgroundColor:'#eeff00',borderRadius:18,display:'block'}}
+                ></span>
+                 <span
+                    style={{width:18,height:18,backgroundColor:'#eeff00',borderRadius:18,display:'block'}}
+                ></span>
+            </div>
             <div
                 className='options-top'
             >   
